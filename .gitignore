@@ -1,0 +1,9 @@
+*.bak
+*.log
+*.sqlite*
+*.db*
+.env
+.env.*
+Thumbs.db
+.DS_Store
+desktop.ini
