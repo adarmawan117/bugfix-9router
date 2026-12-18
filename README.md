@@ -8,7 +8,7 @@ Kumpulan patch & rollback helper untuk **9Router** di Windows (FlyEnv / global n
 
 | Folder | Masalah yang Diatasi | Script Utama | Dokumentasi |
 | :--- | :--- | :--- | :--- |
-| [`sumopod/`](./sumopod/) | Error `HTTP 400 maxItems` JSON Schema pada provider OpenAI/Anthropic-compatible (Sumopod / Aria Router) | [`9router-patch-sumopod.cmd`](./sumopod/9router-patch-sumopod.cmd) | [sumopod/README.md](./sumopod/README.md) |
+| [`sumopod/`](./sumopod/) | Error `HTTP 400 maxItems` / `Invalid schema ... "12" is not of type "integer"` pada provider OpenAI/Anthropic-compatible (Sumopod / Aria Router), `openai`, dan `codex` | [`9router-patch-sumopod.cmd`](./sumopod/9router-patch-sumopod.cmd) | [sumopod/README.md](./sumopod/README.md) |
 | [`unstyle/`](./unstyle/) | Efek CSS **Liquid Glass** & animasi berat di dashboard `v0.6.1+` yang membebani GPU/CPU/RAM | [`9router-disable-liquid-glass.cmd`](./unstyle/9router-disable-liquid-glass.cmd) | [unstyle/README.md](./unstyle/README.md) |
 | [`mitm-gzip/`](./mitm-gzip/) | Request Antigravity terkompresi `gzip` (`GzipRequestMinBytes = 1024`) lolos `passthrough` di MITM `v0.6.3+` tanpa masuk router & usage log | [`9router-patch-mitm-gzip.cmd`](./mitm-gzip/9router-patch-mitm-gzip.cmd) | [mitm-gzip/README.md](./mitm-gzip/README.md) |
 

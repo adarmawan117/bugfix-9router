@@ -121,7 +121,7 @@ Secara bawaan di **9Router v0.5.128**, request dari Antigravity mengirim keyword
 HTTP 400: JSON Schema keyword at 'properties/steps/maxItems' is not accepted by the model.
 ```
 
-Modul `74379` di `chunks/5330.js` milik 9Router sebenarnya sudah memiliki fungsi `h(c.tools)` (`coerceToolSchemaNumbers`), tetapi baru diaktifkan untuk `provider: "nvidia"`. Patch ini mengaktifkan fungsi yang sama **khusus** untuk `openai-compatible-*` dan `anthropic-compatible-*`, sehingga provider bawaan lain (`antigravity`, `claude`, `codex`, dll.) tidak ikut berubah.
+Modul `74379` di `chunks/5330.js` milik 9Router sebenarnya sudah memiliki fungsi `h(c.tools)` (`coerceToolSchemaNumbers`), tetapi baru diaktifkan untuk `provider: "nvidia"`. Selain itu, `CodexExecutor` (`codex`) dan `ChatGptExecutor` (`chatgpt`) mewarisi `BaseExecutor` (`chunks/567.js`), bukan `DefaultExecutor`, sehingga tidak memanggil modul `74379` — dan `CodexExecutor` memakai sanitizer schema internal `p()` sendiri. Patch ini mengaktifkan `coerceToolSchemaNumbers` di `74379` untuk `codex`, `chatgpt`, `openai`, `openai-compatible-*`, dan `anthropic-compatible-*`, menambahkan koersi angka langsung di `CodexExecutor.p()`, serta menyambungkan `ChatGptExecutor.transformRequest`, sehingga provider bawaan lain (`antigravity`, `claude`, dll.) tidak ikut berubah.
 
 ### Cara Menjalankan
 
