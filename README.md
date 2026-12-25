@@ -11,6 +11,7 @@ Kumpulan patch & rollback helper untuk **9Router** di Windows (FlyEnv / global n
 | [`sumopod/`](./sumopod/) | Error `HTTP 400 maxItems` / `Invalid schema ... "12" is not of type "integer"` pada provider OpenAI/Anthropic-compatible (Sumopod / Aria Router), `openai`, dan `codex` | [`9router-patch-sumopod.cmd`](./sumopod/9router-patch-sumopod.cmd) | [sumopod/README.md](./sumopod/README.md) |
 | [`unstyle/`](./unstyle/) | Efek CSS **Liquid Glass** & animasi berat di dashboard `v0.6.1+` yang membebani GPU/CPU/RAM | [`9router-disable-liquid-glass.cmd`](./unstyle/9router-disable-liquid-glass.cmd) | [unstyle/README.md](./unstyle/README.md) |
 | [`mitm-gzip/`](./mitm-gzip/) | Request Antigravity terkompresi `gzip` (`GzipRequestMinBytes = 1024`) lolos `passthrough` di MITM `v0.6.3+` tanpa masuk router & usage log | [`9router-patch-mitm-gzip.cmd`](./mitm-gzip/9router-patch-mitm-gzip.cmd) | [mitm-gzip/README.md](./mitm-gzip/README.md) |
+| [`antigravity-thought-signature/`](./antigravity-thought-signature/) | Error `HTTP 400 Function call is missing a thought_signature in functionCall parts ... position 2` pada Antigravity / Gemini 3 & 4 / Helium di `v0.6.5+` | [`9router-patch-thought-signature.cmd`](./antigravity-thought-signature/9router-patch-thought-signature.cmd) | [antigravity-thought-signature/README.md](./antigravity-thought-signature/README.md) |
 
 ---
 
@@ -26,7 +27,7 @@ Kumpulan patch & rollback helper untuk **9Router** di Windows (FlyEnv / global n
 Double-klik [`9router-rollback-all.cmd`](./9router-rollback-all.cmd), lalu restart 9Router / MITM Proxy dan hard reload browser.
 
 ### Menjalankan Patch Satuan
-Buka folder masing-masing ([`sumopod/`](./sumopod/), [`unstyle/`](./unstyle/), atau [`mitm-gzip/`](./mitm-gzip/)) lalu jalankan file `.cmd` patch/rollback sesuai kebutuhan. Semua script mendukung argumen `--nopause` untuk eksekusi non-interaktif.
+Buka folder masing-masing ([`sumopod/`](./sumopod/), [`unstyle/`](./unstyle/), [`mitm-gzip/`](./mitm-gzip/), atau [`antigravity-thought-signature/`](./antigravity-thought-signature/)) lalu jalankan file `.cmd` patch/rollback sesuai kebutuhan. Semua script mendukung argumen `--nopause` untuk eksekusi non-interaktif.
 
 ---
 
